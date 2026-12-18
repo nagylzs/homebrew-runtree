@@ -7,9 +7,9 @@ class Runtree < Formula
   head "https://github.com/nagylzs/runtree.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/nagylzs/homebrew-runtree/releases/download/runtree-0.3.1"
-    sha256 cellar: :any,                 arm64_tahoe:  "bf708d3783b64226f01bdd624408d5ae753118657ccfc1a13094238396ae8a87"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "25f29399d6a734fe16deed427397bf8f46f7135f854ce748aab6ecae1ee198a4"
+    root_url "https://github.com/nagylzs/homebrew-runtree/releases/download/runtree-0.4.0"
+    sha256 cellar: :any,                 arm64_tahoe:  "dc96dd656d35d6eafbbac4b7f227671895e1d695c23bab57fec99c14c406e84d"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "6e249e7ec3fbfea42f38952e31bba5517c63c36277b70ce0e82218ab38484efd"
   end
 
   depends_on "go" => :build
