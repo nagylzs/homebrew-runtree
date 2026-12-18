@@ -17,7 +17,7 @@ class Runtree < Formula
   uses_from_macos "python" => :build
 
   # The GUI (runtree) needs GTK 4 and VTE; on Linux, the formula has the programs without the GUI
-  # (runtree-headless, rtrunner, runtree-lsp): use the packages of the distribution for the GUI there.
+  # (runtree-tui, runtree-headless, rtrunner, runtree-lsp): use the packages of the distribution for the GUI there.
   on_macos do
     # the libraries that runtree (the GUI) links; gotk4 links libgirepository too
     depends_on "cairo"
