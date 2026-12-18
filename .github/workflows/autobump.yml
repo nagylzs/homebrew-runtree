@@ -2,6 +2,8 @@
 name: brew bump
 
 on:
+  # by hand, right after a release: gh workflow run autobump.yml
+  workflow_dispatch:
   push:
     branches:
       - main
