@@ -1,8 +1,8 @@
 class Runtree < Formula
   desc "Runs a tree of commands, each in its own terminal that you can step into"
   homepage "https://github.com/nagylzs/runtree"
-  url "https://github.com/nagylzs/runtree/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "5455660a13e93d9593fa9b79bf1aca2395a7ea1ad954357dd494f996b369e44a"
+  url "https://github.com/nagylzs/runtree/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "bd103a7dadd9836051d16555f13fdc8dfe47fddafcaeb5e72898159cf33abee3"
   license "GPL-3.0-only"
   head "https://github.com/nagylzs/runtree.git", branch: "main"
 
